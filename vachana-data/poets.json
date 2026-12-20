@@ -1,17 +1,17 @@
 {
   "poets": {
     "Basavanna": {
-      "name": "Basavanna",
+      "name": "Sharana Basavanna",
       "image": "images/Basavanna.jpg",
       "subtitle": "12th-century social reformer, philosopher, and statesman. Founder of the Lingayat movement and master of the vachana tradition."
     },
     "Akkamahadevi": {
-      "name": "Akkamahadevi",
+      "name": "Sharane Akkamahadevi",
       "image": "images/Akkamahadevi.jpg",
       "subtitle": "12th-century mystic saint and devotional poet. Known for her passionate love poetry and radical spiritual independence."
     },
     "Allamaprabhu": {
-      "name": "Allamaprabhu",
+      "name": "Sharana Allamaprabhu",
       "image": "images/Allamaprabhu.jpg",
       "subtitle": "12th-century mystic-saint and vachana poet known for paradoxical teaching and spiritual insight."
     },
@@ -19,6 +19,36 @@
       "name": "Sharana Siddarama",
       "image": "images/Siddarama.jpg",
       "subtitle": "12th-century Sharana saint, philosopher, and social reformer. Known for his teachings on selfless service, inner transformation, and devotion through Kayaka and Dasoha."
+    },
+    "AyadakkiLakkamma": {
+      "name": "Sharane Ayadakki Lakkamma",
+      "image": "images/AyadakkiLakkamma.jpg",
+      "subtitle": "Her 25 surviving Vachanas promoted Kayaka and Dasoha, emphasizing devotion, self-respect, equality, honest work, and freedom from greed."
+    },
+    "JedaraDasimayya": {
+      "name": "Sharana Jedara Dasimayya",
+      "image": "images/JedaraDasimayya.jpg",
+      "subtitle": "He was a weaver and Sharana saint whose Vachanas, emphasize devotion, equality, honest work, charity, and the importance of inner spiritual truth over outward rituals."
+    },
+    "MoligeMahadevi": {
+      "name": "Sharane Molige Mahadevi",
+      "image": "images/MoligeMahadevi.jpg",
+      "subtitle": "With her husband Molige Marayya renounced royal life, and embraced honest work and Dasoha. Her Vachanas explore spiritual awareness, the Shatsthala path, the relationship between action and knowledge, and the unity of the devotee with the Ishtalinga."
+    },
+    "BonthaDevi": {
+      "name": "Sharane Bontha Devi",
+      "image": "images/BonthaDevi.jpg",
+      "subtitle": "A Kashmiri princess turned devotee, renounced worldly life for Shiva, embraced equality, and expressed her spiritual quest through Vachanas signed 'Bidaadi.'"
+    },
+    "Satyakka": {
+      "name": "Sharane Satyakka",
+      "image": "images/Satyakka.jpg",
+      "subtitle": "A Dalit woman known for her humble Kayaka of sweeping devotees homes. Her Vachanas emphasize truthfulness, honest work, devotion, spiritual equality, and the dignity of women."
+    },
+    "Urilingadeva": {
+      "name": "Sharana Urilingadeva",
+      "image": "images/Urilingadeva.jpg",
+      "subtitle": "Deeksha Guru offered Ishtalinga initiation to all, writing Vachanas on universal grace while transforming his disciple Urilingapeddi from a thief into a celebrated Vachana poet."
     }
   }
 }
